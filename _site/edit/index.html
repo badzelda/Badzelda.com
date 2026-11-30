@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Badzelda.com | editor</title>
+<link rel="stylesheet" href="/style.css"><meta name="robots" content="noindex, nofollow">
+</head>
+<body data-cms-file="./src/edit/index.html">
+<div class="wrapper">
+
+  <header class="panel">
+    <h1><a href="/">Badzelda.com</a></h1><nav id="topnav">
+      <ul>
+        <li><a href="/work/introduction/" >work</a></li>
+        <li><a href="/writing/introduction/" >writing</a></li>
+        <li><a href="/art/introduction/" >art</a></li>
+        <li><a href="mailto:nospam@badzelda.com">@</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <link rel="stylesheet" href="/cms/cms.css">
+<div class="panel cms-dash" id="dash">
+  <h2>site editor</h2>
+  <p class="cms-fine">Edits are saved straight to GitHub; the site rebuilds and goes live in about a minute.</p>
+  <div id="dash-body"><noscript>This editor needs JavaScript.</noscript></div>
+</div>
+<script src="/cms/dashboard.js"></script>
+
+
+  <footer>
+    <span>&copy; Zelda Rhiando</span>
+  </footer>
+
+</div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
+<script src="/random-picker.js" defer></script>
+<script src="/lightbox.js" defer></script>
+<script src="/digital-launch.js" defer></script>
+</body>
+</html>

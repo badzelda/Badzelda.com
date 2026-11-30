@@ -6,7 +6,7 @@
 <title>Deny</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/art/deny-anim.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -25,11 +25,11 @@
     <div class="panel"><p class="digital-launch">
             <a href="/digital/deny-anim.html" data-fullscreen-launch>Launch Deny &raquo;</a>
           </p><div class="art-header-row">
-        <h3 class="art-title">Deny</h3>
+        <h3 class="art-title" data-cms-title>Deny</h3>
         <p class="backnext"><a href="/art/poem-toy/">&laquo; back</a> | <a href="/art/deny3-anim/">next &raquo;</a></p>
       </div><p class="art-subtitle">Interactive (Flash/SWF, via Ruffle)</p>
-      <p>A Flash animation from the same archive as Decks and Timeline. Rebuilt to play via Ruffle.</p>
-
+      <div class="cms-body" data-cms-body><p>A Flash animation from the same archive as Decks and Timeline. Rebuilt to play via Ruffle.</p>
+</div>
     </div>
   </div>
 
@@ -48,6 +48,10 @@
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

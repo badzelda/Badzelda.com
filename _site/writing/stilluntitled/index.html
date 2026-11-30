@@ -6,7 +6,7 @@
 <title>Still, Untitled</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/writing/stilluntitled.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,7 +24,7 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/writing/introduction/">&laquo; back</a> | <a href="/writing/authorqanda/">next &raquo;</a></p>
-      <h2>Still, Untitled</h2><p>Individual as fingerprints buildings<br>
+      <h2 data-cms-title>Still, Untitled</h2><div class="cms-body" data-cms-body><p>Individual as fingerprints buildings<br>
 tumble down steep<br>
 sided streets - stairs praising<br>
 the perpendicular the multi hued<br>
@@ -48,7 +48,7 @@ skaters trams all kinds of traffic wrestle;<br>
 hustlers lost on corners in all this vastness...<br>
 <br></p>
 <p>17.04.00.</p>
-
+</div>
     </div>
   </div>
 
@@ -66,6 +66,10 @@ hustlers lost on corners in all this vastness...<br>
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

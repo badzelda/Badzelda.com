@@ -6,7 +6,7 @@
 <title>What Happened Here</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/art/06-what-happened-here.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -29,10 +29,10 @@
           </figure>
         </div>
       <div class="art-header-row">
-        <h3 class="art-title">What Happened Here</h3>
+        <h3 class="art-title" data-cms-title>What Happened Here</h3>
         <p class="backnext"><a href="/art/03-sleeping/">&laquo; back</a> | <a href="/art/babe-in-the-woods-ii/">next &raquo;</a></p>
       </div><p class="art-subtitle">Photography</p>
-      
+      <div class="cms-body" data-cms-body></div>
     </div>
   </div>
 
@@ -51,6 +51,10 @@
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

@@ -6,7 +6,7 @@
 <title>In the Gallery</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/writing/inthegallery.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,7 +24,7 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/writing/onthecanal/">&laquo; back</a> | <a href="/writing/meditationxx/">next &raquo;</a></p>
-      <h2>In the Gallery</h2><div class=bodytext> 
+      <h2 data-cms-title>In the Gallery</h2><div class="cms-body" data-cms-body><div class=bodytext> 
 And all these masks over here are the work of a single artist - as you can see he has a fondness for black and red:<br> 
 <br> 
 Here on the right is a famous work - 'Tamburlaine', where on the tips of bright spears<br> 
@@ -37,7 +37,7 @@ And the title of this exhibition? Surely to title it is to complete it,<br>
 And as the artist says: The universe is always dreaming itself into being.<br><br> 
 1990 
 </div>
-
+</div>
     </div>
   </div>
 
@@ -53,6 +53,10 @@ And as the artist says: The universe is always dreaming itself into being.<br><b
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

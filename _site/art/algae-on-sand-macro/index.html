@@ -6,7 +6,7 @@
 <title>Lucky Seven</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/art/algae-on-sand-macro.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -29,10 +29,10 @@
           </figure>
         </div>
       <div class="art-header-row">
-        <h3 class="art-title">Lucky Seven</h3>
+        <h3 class="art-title" data-cms-title>Lucky Seven</h3>
         <p class="backnext"><a href="/art/04-path-under-tree-skyline/">&laquo; back</a> | <a href="/art/blue-face-painting/">next &raquo;</a></p>
       </div><p class="art-subtitle">Suffolk 2024 | Standalone</p>
-      
+      <div class="cms-body" data-cms-body></div>
     </div>
   </div>
 
@@ -51,6 +51,10 @@
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

@@ -6,7 +6,7 @@
 <title>Wellcome Trust</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/work/wellcome-trust.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,17 +24,17 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/work/nhs-app/">&laquo; back</a> | <a href="/work/tearaway/">next &raquo;</a></p>
-      <h2>Wellcome Trust</h2>
+      <h2 data-cms-title>Wellcome Trust</h2>
         <div class="page-images">
             <figure class="page-image">
               <img src="/img/work/wellcome-trust.png" alt="Mental mapping, engagement mapping and content strategy work for Wellcome Trust" loading="lazy">
               <figcaption>Mental mapping, engagement mapping and content strategy work for Wellcome Trust</figcaption>
             </figure>
         </div>
-      <p><strong>Lead Service designer, Wellcome Trust</strong></p>
+      <div class="cms-body" data-cms-body><p><strong>Lead Service designer, Wellcome Trust</strong></p>
 <p>Wellcome Trust had low UCD maturity - their website structure and grants application process reflected their internal structure rather than mapping to user needs. I worked with internal teams and external users to help them to transition to a more user-centred approach.</p>
 <p>Gathering requirements and synthesising research; defining audiences, as-is experience; setting up, recruiting and carrying out user research; to-be experience and content strategy.</p>
-
+</div>
     </div>
   </div>
 
@@ -49,6 +49,10 @@
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

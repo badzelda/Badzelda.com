@@ -6,7 +6,7 @@
 <title>Winnow</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/work/winnow.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,7 +24,7 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/work/tate/">&laquo; back</a> | <a href="/work/allo/">next &raquo;</a></p>
-      <h2>Winnow</h2>
+      <h2 data-cms-title>Winnow</h2>
         <div class="page-images">
             <figure class="page-image">
               <img src="/img/work/winnow-1.png" alt="Web admin interface for Winnow, visualising waste data for kitchen and management users" loading="lazy">
@@ -35,11 +35,11 @@
               <figcaption>Winnow's in-kitchen Android tablet app for categorising food waste</figcaption>
             </figure>
         </div>
-      <p><strong>Winnow - waste management at scale in commercial kitchens</strong></p>
+      <div class="cms-body" data-cms-body><p><strong>Winnow - waste management at scale in commercial kitchens</strong></p>
 <p>Winnow's clients range from mid to large scale enterprises, with users from kitchen staff to senior management. They need a very flexible way of showing data-intensive information that is scannable but allows them to dive into the detail.</p>
 <p>Visual design of data and reporting created in Sketch, for the web admin interface.</p>
 <p>The in-kitchen Android tablet app allows staff to categorise food waste, and view areas where wastage is prevalent. Visual and interaction design for the in-kitchen Android app.</p>
-
+</div>
     </div>
   </div>
 
@@ -54,6 +54,10 @@
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

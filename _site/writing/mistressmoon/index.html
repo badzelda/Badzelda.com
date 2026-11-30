@@ -6,7 +6,7 @@
 <title>Mistress Moon</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/writing/mistressmoon.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,7 +24,7 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/writing/melting/">&laquo; back</a> | <a href="/writing/ofwaterandotherthings/">next &raquo;</a></p>
-      <h2>Mistress Moon</h2><div class=bodytext> 
+      <h2 data-cms-title>Mistress Moon</h2><div class="cms-body" data-cms-body><div class=bodytext> 
 There's that old inconstant moon, <br> 
 mistress of tides, and change, and flux.<br> 
 Who cares for her now? <br><br> 
@@ -39,7 +39,7 @@ to and fro with the tidal rip<br>
 Holding the wide sea's reins in her hands.<br><br>
 1998</p>
 </div>
-
+</div>
     </div>
   </div>
 
@@ -55,6 +55,10 @@ Holding the wide sea's reins in her hands.<br><br>
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

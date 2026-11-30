@@ -25,7 +25,7 @@ layout: base.html
         {%- if prevItem and nextItem %} | {% endif -%}
         {%- if nextItem -%}<a href="/{{ section }}/{{ nextItem.data.slug }}/">next &raquo;</a>{%- endif -%}
       </p>
-      <h2>{{ title }}</h2>
+      <h2 data-cms-title>{{ title }}</h2>
       {%- if images and images.size > 0 %}
         <div class="page-images">
           {%- for img in images %}
@@ -36,7 +36,7 @@ layout: base.html
           {%- endfor %}
         </div>
       {% endif -%}
-      {{ content }}
+      <div class="cms-body" data-cms-body>{{ content }}</div>
     </div>
   </div>
 

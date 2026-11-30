@@ -6,7 +6,7 @@
 <title>Before the Storm</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/writing/beforethestorm.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,7 +24,7 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/writing/takingpictures/">&laquo; back</a> | <a href="/writing/outdoorexperiences/">next &raquo;</a></p>
-      <h2>Before the Storm</h2><div class=bodytext>Electric Mary mainlining it<br> 
+      <h2 data-cms-title>Before the Storm</h2><div class="cms-body" data-cms-body><div class=bodytext>Electric Mary mainlining it<br> 
 on New York's veins, glows<br> 
 at the wall, naked brickwork stained<br> 
 with life, years, age<br> 
@@ -47,7 +47,7 @@ stairways snake along their sides<br>
 trees of heaven sprout from unlikely ledges <br> 
 fighting the gargoyles perched,<br> 
 and quietly guard all.<br></div>
-
+</div>
     </div>
   </div>
 
@@ -65,6 +65,10 @@ and quietly guard all.<br></div>
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

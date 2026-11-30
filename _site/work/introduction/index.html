@@ -6,7 +6,7 @@
 <title>Introduction</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/work/introduction.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,7 +24,7 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/work/cambridge-university/">next &raquo;</a></p>
-      <h2>Introduction</h2><p class="intro">I've been working in digital media since 1996 - initially for Sunbather Productions, then for Razorfish, and Deepend London. In 2000 I decided to take a sabbatical from Deepend to write a novel (Caposcripti) and since then I have been a 'company of one' - offering information architecture, production, design and coding skills to a wide variety of clients.</p> 
+      <h2 data-cms-title>Introduction</h2><div class="cms-body" data-cms-body><p class="intro">I've been working in digital media since 1996 - initially for Sunbather Productions, then for Razorfish, and Deepend London. In 2000 I decided to take a sabbatical from Deepend to write a novel (Caposcripti) and since then I have been a 'company of one' - offering information architecture, production, design and coding skills to a wide variety of clients.</p> 
 <p class="intro"> 
 In this section you will find a selection of case studies, outlining my <a href="./template.php?ID=70&PageName=projectprocess">methodology</a> with different projects, as well as a client list and <a href="./download/zrhiando-cv-2012-web.pdf">CV</a>. 
 </p> 
@@ -35,7 +35,7 @@ In this section you will find a selection of case studies, outlining my <a href=
 <p><a href="http://dl.dropbox.com/u/67957/Exploding%20Narratives%20and%20Digital%20Devices.pdf">Exploding Narratives and Digital Devices</a> - Let's Talk Digital session for the Guardian.<br />
 <br>
 On <strong>October 1st and 2nd</strong> I'll be teaching a course for the Publishing Training Centre - <a href="http://www.train4publishing.co.uk/blogs/item/developing-digital-products-the-user-centred-way">Developing Digital Products the User-centred Way</a>. See also my post on <a href="http://www.train4publishing.co.uk/news/item/what-user-centred-design-is-and-why-you-should-care-about-it">What is UCD, and why should you care about it?</a>.</p>
-
+</div>
     </div>
   </div>
 
@@ -53,6 +53,10 @@ On <strong>October 1st and 2nd</strong> I'll be teaching a course for the Publis
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

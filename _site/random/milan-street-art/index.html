@@ -6,7 +6,7 @@
 <title>Milan Street Art</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/random/milan-street-art.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,9 +24,9 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/random/quotefromeldoctorow/">&laquo; back</a> | <a href="/random/prussia-cove-watercolour/">next &raquo;</a></p>
-      <h2>Milan Street Art</h2><img src="img/milan-streetart.jpg" width="540" height="504"> 
+      <h2 data-cms-title>Milan Street Art</h2><div class="cms-body" data-cms-body><img src="img/milan-streetart.jpg" width="540" height="504"> 
 <p>Street Art, Milan, 2013</p><br>
-
+</div>
     </div>
   </div>
 
@@ -41,6 +41,10 @@
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

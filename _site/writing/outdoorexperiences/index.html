@@ -6,7 +6,7 @@
 <title>Outdoor Experiences</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/writing/outdoorexperiences.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,7 +24,7 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/writing/beforethestorm/">&laquo; back</a></p>
-      <h2>Outdoor Experiences</h2><p>By my grandomother, Kitty Kenna</p>
+      <h2 data-cms-title>Outdoor Experiences</h2><div class="cms-body" data-cms-body><p>By my grandomother, Kitty Kenna</p>
 <p> 
 There were 9 children in our family: 7 girls and 2 boys. We lived in a typical old-fashioned rambling house in a village called Dalkey in Co. Dublin, Ireland.<br><br> 
 With so many children my mother was always busy, sometimes harassed, and we were mostly only allowed in the house for meals, or if the weather was bad; so we spent our days in the surrounding fields or climbing Killiney Hill.<br><br> 
@@ -50,7 +50,7 @@ It was not easy to rescue me, and a professional rescue team was called. The pre
 <p> 
 The castle still stands and the Druid's Chair is a protected site. Killiney Hill still dominates the village, but my floaty days are over. I now enjoy the view over the quarry from the safety of my caf  table, and the security of a nice cup of tea. 
 </p> 
-
+</div>
     </div>
   </div>
 
@@ -68,6 +68,10 @@ The castle still stands and the Druid's Chair is a protected site. Killiney Hill
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

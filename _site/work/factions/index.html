@@ -6,7 +6,7 @@
 <title>Prototype Factions</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/work/factions.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,17 +24,17 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/work/gruffalo-songbook/">&laquo; back</a> | <a href="/work/jobhawk/">next &raquo;</a></p>
-      <h2>Prototype Factions</h2>
+      <h2 data-cms-title>Prototype Factions</h2>
         <div class="page-images">
             <figure class="page-image">
               <img src="/img/work/factions.jpg" alt="Prototype Factions: a Facebook Places location-based multiplayer game, with concept user-journey wireframes" loading="lazy">
               <figcaption>Prototype Factions: a Facebook Places location-based multiplayer game, with concept user-journey wireframes</figcaption>
             </figure>
         </div>
-      <p><strong>Prototype 2: Factions - global multiplayer game</strong></p>
+      <div class="cms-body" data-cms-body><p><strong>Prototype 2: Factions - global multiplayer game</strong></p>
 <p>Prototype Factions is a mobile- and web-based game whereby points are scored, status gained, content unlocked and prizes won by checking in to physical locations via Facebook Places and through digital locations.</p>
 <p>Visual design for mobile Facebook app, as well as information architecture and wireframing.</p>
-
+</div>
     </div>
   </div>
 
@@ -49,6 +49,10 @@
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

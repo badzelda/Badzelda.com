@@ -6,7 +6,7 @@
 <title>The Leavetaking</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/writing/theleavetaking.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,7 +24,7 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/writing/thepolarbearspicnic/">&laquo; back</a> | <a href="/writing/thesculptor/">next &raquo;</a></p>
-      <h2>The Leavetaking</h2><div class=bodytext>This farewell is a silent one:<br> 
+      <h2 data-cms-title>The Leavetaking</h2><div class="cms-body" data-cms-body><div class=bodytext>This farewell is a silent one:<br> 
 Inscribed on your skin<br> 
 With lips and fingers;<br> 
 Implicit in the twinings <br> 
@@ -44,7 +44,7 @@ And shared breath brush thoughts of you<br>
 From my head.<br><br>
 1990</p>
 </div>
-
+</div>
     </div>
   </div>
 
@@ -60,6 +60,10 @@ From my head.<br><br>
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

@@ -6,7 +6,7 @@
 <title>Badzelda.com | home</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/index.html">
 <div class="wrapper">
 
   <header class="panel">
@@ -59,7 +59,7 @@
 
         </div>
       
-        <div class="random-piece" data-random >
+        <div class="random-piece" data-random hidden>
           <div class=bodytext> 
 <iframe width="630" height="315" src="https://www.youtube.com/embed/E0rIQJf2FDc?rel=0" frameborder="0" allowfullscreen=""></iframe> 
 </div>
@@ -117,7 +117,7 @@
 
         </div>
       
-        <div class="random-piece" data-random hidden>
+        <div class="random-piece" data-random >
           <p class="quote">'The mass media first convinced us that the imaginary was real, and now they are convincing us that the real is imaginary; and the more reality the TV screen shows us, the more cinematic our everyday world becomes. Until, as certain philosophers have insisted, we will think that we are alone in the world, and that everything else is the film that God or some evil spirit is projecting before our eyes.'</p> 
 <p>'How to React to Familiar Faces', Umberto Eco, 1989</p>
 
@@ -309,6 +309,10 @@ Is love enough to fill the hole inside us?<br><br>
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

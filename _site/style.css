@@ -439,3 +439,5 @@ footer img { vertical-align: middle; }
 
   .form-row { flex-direction: column; }
 }
+/* wrapper used by the Blameless inline editor; invisible to layout */
+.cms-body { display: contents; }

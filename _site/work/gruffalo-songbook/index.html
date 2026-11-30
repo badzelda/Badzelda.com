@@ -6,7 +6,7 @@
 <title>Gruffalo Songbook</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/work/gruffalo-songbook.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,17 +24,17 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/work/allo/">&laquo; back</a> | <a href="/work/factions/">next &raquo;</a></p>
-      <h2>Gruffalo Songbook</h2>
+      <h2 data-cms-title>Gruffalo Songbook</h2>
         <div class="page-images">
             <figure class="page-image">
               <img src="/img/work/gruffalo-songbook.jpg" alt="The Gruffalo Songbook for Macmillan Kids, letting children remix and record their own songs" loading="lazy">
               <figcaption>The Gruffalo Songbook for Macmillan Kids, letting children remix and record their own songs</figcaption>
             </figure>
         </div>
-      <p><strong>Gruffalo Songbook, for Macmillan Kids</strong></p>
+      <div class="cms-body" data-cms-body><p><strong>Gruffalo Songbook, for Macmillan Kids</strong></p>
 <p>The Gruffalo Songbook invites children to remix their favourite music, and inspires them to write their own songs.</p>
 <p>Concept development, visual design, prototyping and product delivery.</p>
-
+</div>
     </div>
   </div>
 
@@ -49,6 +49,10 @@
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

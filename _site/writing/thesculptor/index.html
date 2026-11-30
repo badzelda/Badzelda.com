@@ -6,7 +6,7 @@
 <title>The Sculptor</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/writing/thesculptor.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,7 +24,7 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/writing/theleavetaking/">&laquo; back</a> | <a href="/writing/willyouwontyouwell/">next &raquo;</a></p>
-      <h2>The Sculptor</h2><div class=bodytext>The years have made him blind<br> 
+      <h2 data-cms-title>The Sculptor</h2><div class="cms-body" data-cms-body><div class=bodytext>The years have made him blind<br> 
 Both to his work and praise - <br> 
 Now he sculpts with his fingertips<br> 
 What others appreciate with their eyes.<br><br> 
@@ -38,7 +38,7 @@ To those already written, he is filling out form P37<br>
 For a new set of National Health glasses.<br><br>
 1997</p>
 </div>
-
+</div>
     </div>
   </div>
 
@@ -54,6 +54,10 @@ For a new set of National Health glasses.<br><br>
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

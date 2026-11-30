@@ -4,6 +4,9 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/lightbox.js");
   eleventyConfig.addPassthroughCopy("src/digital-launch.js");
   eleventyConfig.addPassthroughCopy("src/img");
+  eleventyConfig.addPassthroughCopy("src/cms/cms.js");
+eleventyConfig.addPassthroughCopy("src/cms/cms.css");
+eleventyConfig.addPassthroughCopy("src/cms/dashboard.js");
   eleventyConfig.addPassthroughCopy("src/digital");
 
   // src/digital/*.html are self-contained interactive pieces (ColourPlayer,

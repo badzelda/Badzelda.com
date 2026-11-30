@@ -6,7 +6,7 @@
 <title>Withdrawal</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/writing/withdrawal.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,7 +24,7 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/writing/willyouwontyouwell/">&laquo; back</a> | <a href="/writing/hydeparkinoctober/">next &raquo;</a></p>
-      <h2>Withdrawal</h2><div class=bodytext>Once upon a time there wod a nebbly nod<br> 
+      <h2 data-cms-title>Withdrawal</h2><div class="cms-body" data-cms-body><div class=bodytext>Once upon a time there wod a nebbly nod<br> 
 Wot I trothe, ee knew im 'ow to plod;<br> 
 'Ee plod 'is trothe day be wibbly day,<br> 
 Eek non wot knew 'im listened wot ee say.<br> 
@@ -36,7 +36,7 @@ And his is not to reason why<br>
 'is fearly clash is foughten day by bleeding day;<br> 
 'Ee struggles on, and Eek as well ee may.<br> 
 </div>
-
+</div>
     </div>
   </div>
 
@@ -54,6 +54,10 @@ And his is not to reason why<br>
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

@@ -6,7 +6,7 @@
 <title>Room with a View</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/random/roomwithaview.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,8 +24,8 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/random/liliflower/">&laquo; back</a> | <a href="/random/studyforbabeinthewoods/">next &raquo;</a></p>
-      <h2>Room with a View</h2><p><img src="http://farm4.static.flickr.com/3403/3650091883_4c7a7fce41_o.jpg" width="530"><p>Room with a View, 22/06/09</p></p>
-
+      <h2 data-cms-title>Room with a View</h2><div class="cms-body" data-cms-body><p><img src="http://farm4.static.flickr.com/3403/3650091883_4c7a7fce41_o.jpg" width="530"><p>Room with a View, 22/06/09</p></p>
+</div>
     </div>
   </div>
 
@@ -42,6 +42,10 @@
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

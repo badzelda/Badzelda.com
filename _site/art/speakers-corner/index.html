@@ -6,7 +6,7 @@
 <title>Speakers Corner</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/art/speakers-corner.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -29,11 +29,11 @@
               <a href="/digital/speakerscorner-ticker.html" data-fullscreen-launch>Launch Speakers Corner &raquo;</a>
             </p>
           </div><div class="art-header-row">
-        <h3 class="art-title">Speakers Corner</h3>
+        <h3 class="art-title" data-cms-title>Speakers Corner</h3>
         <p class="backnext"><a href="/art/colour-player/">&laquo; back</a> | <a href="/art/little-book/">next &raquo;</a></p>
       </div><p class="art-subtitle">Interactive (HTML5)</p>
-      <p>A ticker piece cycling through fragments of poetry, originally built in 2003. Rebuilt as a self-contained piece — click through to view.</p>
-
+      <div class="cms-body" data-cms-body><p>A ticker piece cycling through fragments of poetry, originally built in 2003. Rebuilt as a self-contained piece — click through to view.</p>
+</div>
     </div>
   </div>
 
@@ -52,6 +52,10 @@
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

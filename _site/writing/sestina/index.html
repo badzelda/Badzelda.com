@@ -6,7 +6,7 @@
 <title>Sestina</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/writing/sestina.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,7 +24,7 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/writing/riposte/">&laquo; back</a> | <a href="/writing/thefatcontroller/">next &raquo;</a></p>
-      <h2>Sestina</h2><div class=bodytext>I gazed out of my window for an hour today<br> 
+      <h2 data-cms-title>Sestina</h2><div class="cms-body" data-cms-body><div class=bodytext>I gazed out of my window for an hour today<br> 
 In blank-eyed expectation of your coming;<br> 
 And all I saw was leaves<br> 
 Falling from the trees;<br> 
@@ -62,7 +62,7 @@ Yesterday I dreamt it. I wanted today<br>
 To chase away the vision with the sight of you.<br><br>
 1994</p>
 </div>
-
+</div>
     </div>
   </div>
 
@@ -80,6 +80,10 @@ To chase away the vision with the sight of you.<br><br>
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

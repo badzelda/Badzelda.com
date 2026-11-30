@@ -6,7 +6,7 @@
 <title>Self Portrait</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/random/selfportrait.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,9 +24,9 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/random/barebranches/">&laquo; back</a> | <a href="/random/partylegs/">next &raquo;</a></p>
-      <h2>Self Portrait</h2><img src="./img/gallery/images/zeldarhiando_selfportrait_thumb.jpg" width="500"> 
+      <h2 data-cms-title>Self Portrait</h2><div class="cms-body" data-cms-body><img src="./img/gallery/images/zeldarhiando_selfportrait_thumb.jpg" width="500"> 
 <p>'Self portrait' - acrylic on watercolour paper, July 2009</p>
-
+</div>
     </div>
   </div>
 
@@ -43,6 +43,10 @@
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

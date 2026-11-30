@@ -6,7 +6,7 @@
 <title>Decks</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/art/decks.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -29,11 +29,11 @@
               <a href="/digital/decks.html" data-fullscreen-launch>Launch Decks &raquo;</a>
             </p>
           </div><div class="art-header-row">
-        <h3 class="art-title">Decks</h3>
+        <h3 class="art-title" data-cms-title>Decks</h3>
         <p class="backnext"><a href="/art/eliza/">&laquo; back</a> | <a href="/art/timeline/">next &raquo;</a></p>
       </div><p class="art-subtitle">Interactive (Flash/SWF, via Ruffle)</p>
-      <p>A Flash toy from the Sunbather years, built when Flash was still the way to make anything move on the web. Rebuilt to play via Ruffle, an emulator that runs original Flash files without the long-dead Flash Player plugin.</p>
-
+      <div class="cms-body" data-cms-body><p>A Flash toy from the Sunbather years, built when Flash was still the way to make anything move on the web. Rebuilt to play via Ruffle, an emulator that runs original Flash files without the long-dead Flash Player plugin.</p>
+</div>
     </div>
   </div>
 
@@ -52,6 +52,10 @@
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

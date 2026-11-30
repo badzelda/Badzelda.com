@@ -6,7 +6,7 @@
 <title>Will You, Won't You, Well?</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/writing/willyouwontyouwell.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,7 +24,7 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/writing/thesculptor/">&laquo; back</a> | <a href="/writing/withdrawal/">next &raquo;</a></p>
-      <h2>Will You, Won't You, Well?</h2><div class=bodytext> 
+      <h2 data-cms-title>Will You, Won't You, Well?</h2><div class="cms-body" data-cms-body><div class=bodytext> 
 <img src="img/gallery/thumbs/willyoumatt.gif" alt="Illustration by Matt Hutchinson"> 
 <br clear=all><br> 
 Darling will you still love me when<br> 
@@ -51,7 +51,7 @@ And when I'm dead, flesh crumbled, all forgotten,<br>
 will you dig me up and love me rotten?<br></p>
 <blockquote>Will you, won't you, well?</blockquote><br> 
 1996</div>
-
+</div>
     </div>
   </div>
 
@@ -67,6 +67,10 @@ will you dig me up and love me rotten?<br></p>
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

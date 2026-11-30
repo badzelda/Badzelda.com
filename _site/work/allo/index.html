@@ -6,7 +6,7 @@
 <title>Allo</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/work/allo.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,17 +24,17 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/work/winnow/">&laquo; back</a> | <a href="/work/gruffalo-songbook/">next &raquo;</a></p>
-      <h2>Allo</h2>
+      <h2 data-cms-title>Allo</h2>
         <div class="page-images">
             <figure class="page-image">
               <img src="/img/work/allo.jpg" alt="Allo voice-chat app across phone, web push notification, and Android Wear" loading="lazy">
               <figcaption>Allo voice-chat app across phone, web push notification, and Android Wear</figcaption>
             </figure>
         </div>
-      <p><strong>Allo - voice chat app</strong></p>
+      <div class="cms-body" data-cms-body><p><strong>Allo - voice chat app</strong></p>
 <p>Allo is a voice-chat app, using end-to-end encryption, and allowing users to share maps, images and locations as well as voice.</p>
 <p>Featuring web, Android phone and Android Wear implementations. Input included logo and visual design as well as UX.</p>
-
+</div>
     </div>
   </div>
 
@@ -49,6 +49,10 @@
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

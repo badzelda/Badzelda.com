@@ -6,7 +6,7 @@
 <title>vignette</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/random/vignette.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,8 +24,8 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/random/blog-quote/">&laquo; back</a> | <a href="/random/aerodynamics/">next &raquo;</a></p>
-      <h2>vignette</h2><div class=quote><b>1: Vignette</b><BR> <br> Door after door; shabby walls, even<BR> the lightfittings with their tidemarks<BR> of grubby fingertips - you could see<BR> the lives that were lived there - <BR> intensely; the small sad round of them.<BR></div>
-
+      <h2 data-cms-title>vignette</h2><div class="cms-body" data-cms-body><div class=quote><b>1: Vignette</b><BR> <br> Door after door; shabby walls, even<BR> the lightfittings with their tidemarks<BR> of grubby fingertips - you could see<BR> the lives that were lived there - <BR> intensely; the small sad round of them.<BR></div>
+</div>
     </div>
   </div>
 
@@ -40,6 +40,10 @@
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

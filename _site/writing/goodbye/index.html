@@ -6,7 +6,7 @@
 <title>Goodbye</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/writing/goodbye.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,9 +24,9 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/writing/fidel/">&laquo; back</a> | <a href="/writing/habit/">next &raquo;</a></p>
-      <h2>Goodbye</h2><div class=bodytext>Out of the blue<BR> like a lightning bolt<BR> you shot vibrantly through my veins - <BR> like a drug!<BR> <BR> - like heroin...<BR> Strange how<BR> now<BR> that you're gone my limbs shiver,<BR> and my bones are wracked with pains.<BR> <BR> Each shot, each high, your smile;<BR> each flush and caress, every<BR> blush of pleasure<BR> whilst we were together...<BR> tears up my guts:<BR> <BR> there was only you. 
+      <h2 data-cms-title>Goodbye</h2><div class="cms-body" data-cms-body><div class=bodytext>Out of the blue<BR> like a lightning bolt<BR> you shot vibrantly through my veins - <BR> like a drug!<BR> <BR> - like heroin...<BR> Strange how<BR> now<BR> that you're gone my limbs shiver,<BR> and my bones are wracked with pains.<BR> <BR> Each shot, each high, your smile;<BR> each flush and caress, every<BR> blush of pleasure<BR> whilst we were together...<BR> tears up my guts:<BR> <BR> there was only you. 
 <br><br>1999</div>
-
+</div>
     </div>
   </div>
 
@@ -44,6 +44,10 @@
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

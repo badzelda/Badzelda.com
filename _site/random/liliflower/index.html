@@ -6,7 +6,7 @@
 <title>lili flower</title>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-cms-file="./src/content/random/liliflower.md">
 <div class="wrapper">
 
   <header class="panel">
@@ -24,10 +24,10 @@
   <div class="content-col">
     <div class="panel">
       <p class="backnext"><a href="/random/fukushima-dreams-video/">&laquo; back</a> | <a href="/random/roomwithaview/">next &raquo;</a></p>
-      <h2>lili flower</h2><img src="./img/gallery/images/lily_flower.jpg"> 
+      <h2 data-cms-title>lili flower</h2><div class="cms-body" data-cms-body><img src="./img/gallery/images/lily_flower.jpg"> 
 <br><br> 
 <div class="quote">We only think we are creating things that don't already exist in nature.</div>
-
+</div>
     </div>
   </div>
 
@@ -42,6 +42,10 @@
   </footer>
 
 </div>
+<script>
+// Blameless: only loads the editor for someone who has signed in on this browser.
+try{if(localStorage.getItem("blameless.token")){var s=document.createElement("script");s.src="/cms/cms.js";s.defer=true;document.body.appendChild(s);}}catch(e){}
+</script>
 <script src="/random-picker.js" defer></script>
 <script src="/lightbox.js" defer></script>
 <script src="/digital-launch.js" defer></script>

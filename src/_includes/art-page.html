@@ -45,7 +45,7 @@ layout: base.html
         </p>
       {% endif -%}
       <div class="art-header-row">
-        <h3 class="art-title">{{ title }}</h3>
+        <h3 class="art-title" data-cms-title>{{ title }}</h3>
         <p class="backnext">
           {%- if prevItem -%}<a href="/art/{{ prevItem.data.slug }}/">&laquo; back</a>{%- endif -%}
           {%- if prevItem and nextItem %} | {% endif -%}
@@ -61,7 +61,7 @@ layout: base.html
         {%- if hasLocationOrYear and medium %} | {% endif -%}
         {%- if medium %}{{ medium }}{% endif -%}
       </p>
-      {{ content }}
+      <div class="cms-body" data-cms-body>{{ content }}</div>
     </div>
   </div>
 
