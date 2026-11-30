@@ -13,4 +13,4 @@ images: [{"file":"/img/work/wellcome-trust.png","caption":"Mental mapping, engag
 ---
 <p><strong>Lead Service designer, Wellcome Trust</strong></p>
 <p>Wellcome Trust had low UCD maturity - their website structure and grants application process reflected their internal structure rather than mapping to user needs. I worked with internal teams and external users to help them to transition to a more user-centred approach.</p>
-<p>Gathering requirements and synthesising research; defining audiences, as-is experience; setting up, recruiting and carrying out user research; to-be experience and content strategy.</p>
+<p>Gathering requirements and synthesising research; defining audiences, as-is experience; setting up, recruiting and carrying out user research; to-be experience and content strategy. help</p>
