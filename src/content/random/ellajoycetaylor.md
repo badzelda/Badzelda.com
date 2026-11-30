@@ -9,4 +9,4 @@ keywords: "beautifulbabygirl"
 description: "Ella Joyce Taylor"
 date: 2005-01-08
 order: 3
----<img src=./img/ella/ella_sleeping.jpg width="530">
+---<img src=/img/ella/ella_sleeping.jpg width="530">

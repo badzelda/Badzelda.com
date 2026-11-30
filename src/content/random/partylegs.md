@@ -9,4 +9,4 @@ keywords: ""
 description: ""
 date: 2004-01-19
 order: 3
----<img src=./img/gallery/images/party_legs.jpg width="500">
+---<img src=/img/gallery/images/party_legs.jpg width="500">

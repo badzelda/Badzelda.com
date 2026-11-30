@@ -9,4 +9,4 @@ keywords: ""
 description: "brixton market"
 date: 2004-01-19
 order: 7
----<img src=./img/gallery/images/brixton_market.jpg width="400">
+---<img src=/img/gallery/images/brixton_market.jpg width="400">
